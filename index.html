@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kanban Board</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main>
+      <!-- Navigation -->
+      <div class="nav">
+        <div class="left">
+          <h1>Kanban Board</h1>
+        </div>
+
+        <div class="button">
+          <button type="button" class="obtn">Add Task</button>
+        </div>
+      </div>
+
+      <!-- Create Task Modal -->
+      <div class="new_main">
+        <div class="newTask">
+          <form>
+            <h2>Create New Task</h2>
+
+            <input
+              type="text"
+              id="taskTitle"
+              name="title_new"
+              placeholder="Enter Task Title"
+            />
+
+            <input
+              type="text"
+              id="taskDesc"
+              name="desc_new"
+              placeholder="Enter Task Description"
+              class="ndesc"
+            />
+
+            <div class="modal-buttons">
+              <button type="button" class="cancelBtn">Cancel</button>
+              <button type="button" class="createBtn">Create</button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Kanban Board -->
+      <section class="board">
+        <!-- To Do Column -->
+        <div id="todoList" class="task-columns">
+          <div class="heading">
+            <div class="left">To Do</div>
+            <div class="right count">1</div>
+          </div>
+
+          <div draggable="true" class="task">
+            <h3>Task 1</h3>
+            <p>Description for Task 1</p>
+            <button class="deleteBtn">Delete</button>
+          </div>
+        </div>
+
+        <!-- In Progress Column -->
+        <div id="progress" class="task-columns">
+          <div class="heading">
+            <div class="left">In Progress</div>
+            <div class="right count">0</div>
+          </div>
+        </div>
+
+        <!-- Done Column -->
+        <div id="done" class="task-columns">
+          <div class="heading">
+            <div class="left">Done</div>
+            <div class="right count">0</div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

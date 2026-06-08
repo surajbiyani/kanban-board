@@ -1,0 +1,223 @@
+# Kanban Board Project Documentation
+
+## Project Overview
+
+The Kanban Board is a task management application that helps users organize and track their work using a visual workflow. Tasks can be created, moved between different stages, and managed efficiently.
+
+The project is built using:
+
+* HTML5
+* CSS3
+* JavaScript (Vanilla JS)
+
+---
+
+## Project Goal
+
+The goal of this project is to learn and implement:
+
+* DOM Manipulation
+* Event Handling
+* Drag and Drop API
+* Dynamic Element Creation
+* Responsive UI Design
+* JavaScript Project Architecture
+
+---
+
+## Features Implemented
+
+### 1. Task Creation
+
+Users can create new tasks by clicking the "Add Task" button.
+
+Information captured:
+
+* Task Title
+* Task Description
+
+### 2. Task Deletion
+
+Users can remove unwanted tasks using the Delete button.
+
+### 3. Drag and Drop
+
+Tasks can be dragged and dropped between:
+
+* To Do
+* In Progress
+* Done
+
+columns.
+
+### 4. Task Count
+
+Each column displays the number of tasks currently present.
+
+### 5. Modal Popup
+
+A popup form is displayed for creating tasks.
+
+### 6. Responsive Layout
+
+The application adapts to different screen sizes.
+
+---
+
+## Project Structure
+
+index.html
+
+Responsible for:
+
+* Page Layout
+* Kanban Columns
+* Modal Structure
+* Buttons and Inputs
+
+style.css
+
+Responsible for:
+
+* Layout Design
+* Colors and Typography
+* Responsive Design
+* Modal Styling
+* Task Card Styling
+
+script.js
+
+Responsible for:
+
+* Creating Tasks
+* Deleting Tasks
+* Drag and Drop Functionality
+* Updating Task Counts
+* Modal Open/Close Logic
+
+---
+
+## User Workflow
+
+Step 1:
+User clicks "Add Task"
+
+Step 2:
+Task creation popup opens
+
+Step 3:
+User enters:
+
+* Task Title
+* Task Description
+
+Step 4:
+User clicks Create
+
+Step 5:
+Task is dynamically added to the To Do column
+
+Step 6:
+User drags task to:
+
+* In Progress
+* Done
+
+Step 7:
+Task counts are updated automatically
+
+---
+
+## JavaScript Concepts Used
+
+### DOM Selection
+
+Used:
+
+* querySelector()
+* querySelectorAll()
+
+Purpose:
+Selecting elements from the page.
+
+### Event Listeners
+
+Used:
+
+* click
+* dragstart
+* dragend
+* dragenter
+* dragleave
+* dragover
+* drop
+
+Purpose:
+Handling user actions.
+
+### Dynamic Elements
+
+Used:
+
+* createElement()
+* appendChild()
+
+Purpose:
+Creating tasks dynamically.
+
+### Functions
+
+Examples:
+
+* updateCounts()
+* addDragEvents()
+* addDeleteEvent()
+
+Purpose:
+Reusable code and better maintainability.
+
+---
+
+## Challenges Faced
+
+1. Making dynamically created tasks draggable.
+2. Updating task counts after task movement.
+3. Handling drag-and-drop events correctly.
+4. Managing modal visibility.
+5. Keeping the code organized and reusable.
+
+---
+
+## Future Enhancements
+
+### Version 2 Features
+
+* Edit Task
+* Task Priority (High, Medium, Low)
+* Due Dates
+* Search Tasks
+* Filter Tasks
+* Local Storage
+* Dark/Light Theme Toggle
+* Task Categories
+* Activity History
+
+---
+
+## Learning Outcomes
+
+After completing this project, the developer gained practical experience in:
+
+* HTML Structure Design
+* CSS Layout Techniques
+* JavaScript DOM Manipulation
+* Event Handling
+* Dynamic UI Updates
+* Drag and Drop Functionality
+* Project Planning and Development Workflow
+
+---
+
+## Conclusion
+
+The Kanban Board project demonstrates the ability to build an interactive task management application using Vanilla JavaScript. It serves as a strong foundation for learning advanced frameworks such as React and for understanding real-world application development.
